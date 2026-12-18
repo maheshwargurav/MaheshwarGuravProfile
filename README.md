@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Maheshwar Gurav
 - 👀 I’m interested in Cloud Networking and Infrastructure.
-- 🌱 I’m currently learning REST API development.
+- 🌱 Software & Cloud Engineer building on AWS | Currently studying for SAA-C03
 - ⚡ Fun fact: I have drifted my 10th gen Civic in Bonneville Salt Flats, Utah
 
 <!---
